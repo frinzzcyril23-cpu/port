@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Frinz Cyril Tayros — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div id="cursor"></div>
+  <div id="cursor-follow"></div>
+
+  <!-- PROGRESS BAR -->
+  <div id="progress-bar"></div>
+
+  <!-- THEME TOGGLE -->
+  <button id="themeToggle" aria-label="Toggle theme">◐</button>
+
+  <!-- ===== NAV ===== -->
+  <nav id="nav">
+    <div class="nav-logo mono">FCT<span class="blink">_</span></div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-badge mono">● OPEN TO WORK</div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-left">
+      <div class="hero-tag mono">[ IT STUDENT @ CPC — CEBU, PH ]</div>
+      <h1 class="hero-title">
+        <span class="tl" id="tl1">FRINZ</span>
+        <span class="tl yellow" id="tl2">CYRIL</span>
+        <span class="tl" id="tl3">TAYROS</span>
+      </h1>
+      <p class="hero-desc" id="heroDesc">
+        Passionate about building new things —<br>eager to grow through every challenge.
+      </p>
+      <div class="hero-cta" id="heroCta">
+        <a href="#projects" class="btn-primary">VIEW WORK ↓</a>
+        <a href="https://github.com/frinzzcyril23-cpu" target="_blank" class="btn-outline">GITHUB ↗</a>
+        <a href="#contact" class="btn-outline">CONTACT</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="photo-brutalist">
+        <img src="img/P.jpg" alt="Frinz Cyril Tayros">
+        <div class="photo-label mono">FRINZ.JPG</div>
+      </div>
+      <div class="floating-stat" id="fs1">
+        <span class="fs-n mono">3</span>
+        <span class="fs-l">PROJECTS</span>
+      </div>
+      <div class="floating-stat" id="fs2">
+        <span class="fs-n mono">2026</span>
+        <span class="fs-l">YEAR</span>
+      </div>
+    </div>
+
+    <div class="marquee-bar">
+      <div class="marquee-track">
+        <span>HTML &amp; CSS</span><span class="mx">✦</span>
+        <span>JAVASCRIPT</span><span class="mx">✦</span>
+        <span>DATABASES</span><span class="mx">✦</span>
+        <span>PROGRAMMING</span><span class="mx">✦</span>
+        <span>WEB DESIGN</span><span class="mx">✦</span>
+        <span>HTML &amp; CSS</span><span class="mx">✦</span>
+        <span>JAVASCRIPT</span><span class="mx">✦</span>
+        <span>DATABASES</span><span class="mx">✦</span>
+        <span>PROGRAMMING</span><span class="mx">✦</span>
+        <span>WEB DESIGN</span><span class="mx">✦</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about">
+    <div class="section-inner">
+      <div class="sec-head">
+        <span class="sec-num mono">002 /</span>
+        <h2 class="sec-title gsap-title">ABOUT <span class="outline">ME</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text gsap-fade">
+          <p>I'm <strong>Frinz Cyril Tayros</strong>, an IT student at CPC with a strong passion for technology, learning, and creating meaningful digital experiences.</p>
+          <p>I enjoy exploring new tools and frameworks — always building, always learning.</p>
+          <a href="#contact" class="btn-primary" style="margin-top:1.8rem;display:inline-block;">LET'S TALK ↗</a>
+        </div>
+        <div class="bento-grid">
+          <div class="bento-card gsap-card"><span class="b-ico">🎓</span><h4>EDUCATION</h4><p>IT Student — CPC</p></div>
+          <div class="bento-card gsap-card"><span class="b-ico">📍</span><h4>LOCATION</h4><p>Marigondon, Lapu-lapu City, Cebu</p></div>
+          <div class="bento-card gsap-card"><span class="b-ico">💡</span><h4>INTERESTS</h4><p>Web Dev, Programming, Technology</p></div>
+          <div class="bento-card gsap-card"><span class="b-ico">🎯</span><h4>GOAL</h4><p>Build impactful digital solutions</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="skills">
+    <div class="section-inner">
+      <div class="sec-head">
+        <span class="sec-num mono">003 /</span>
+        <h2 class="sec-title gsap-title">MY <span class="outline">SKILLS</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card gsap-card">
+          <div class="sk-top"><span class="sk-ico">🌐</span><span class="sk-pct mono">80%</span></div>
+          <h3>HTML &amp; CSS</h3>
+          <p>Structuring and styling web pages with modern CSS techniques.</p>
+          <div class="sk-bar"><div class="sk-fill" data-w="80"></div></div>
+        </div>
+        <div class="skill-card gsap-card">
+          <div class="sk-top"><span class="sk-ico">⚡</span><span class="sk-pct mono">10%</span></div>
+          <h3>JavaScript</h3>
+          <p>Adding interactivity and dynamic behavior to web pages.</p>
+          <div class="sk-bar"><div class="sk-fill" data-w="10"></div></div>
+        </div>
+        <div class="skill-card gsap-card">
+          <div class="sk-top"><span class="sk-ico">🗄️</span><span class="sk-pct mono">15%</span></div>
+          <h3>Databases</h3>
+          <p>Basic SQL and database design for managing data effectively.</p>
+          <div class="sk-bar"><div class="sk-fill" data-w="15"></div></div>
+        </div>
+        <div class="skill-card gsap-card">
+          <div class="sk-top"><span class="sk-ico">🐍</span><span class="sk-pct mono">25%</span></div>
+          <h3>Programming</h3>
+          <p>Fundamentals of programming logic and problem solving.</p>
+          <div class="sk-bar"><div class="sk-fill" data-w="25"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="projects">
+    <div class="section-inner">
+      <div class="sec-head">
+        <span class="sec-num mono">004 /</span>
+        <h2 class="sec-title gsap-title">PROJECTS <span class="outline">— DRAG ME</span></h2>
+      </div>
+      <p class="drag-hint mono gsap-fade">↖ Cards are draggable — move them around the screen!</p>
+      <div class="proj-arena" id="projArena">
+
+        <div class="proj-card draggable gsap-card" id="pc1">
+          <div class="pc-header"><span class="pc-num mono">01</span><span class="pc-ico">💼</span></div>
+          <span class="pc-tag">WEB</span>
+          <h3>Poster</h3>
+          <p>Keep going despite challenges—every step brings you closer to your dreams</p>
+          <div class="pc-foot">
+            <span class="mono pc-tech">HTML · CSS · JS </span>
+            <a href="https://poster-frinz.netlify.app/" target="_blank" class="pc-live">LIVE ↗</a>
+          </div>
+          <div class="drag-handle mono">⠿ DRAG</div>
+        </div>
+
+        <div class="proj-card draggable gsap-card" id="pc2">
+          <div class="pc-header"><span class="pc-num mono">02</span><span class="pc-ico">📋</span></div>
+          <span class="pc-tag">SCHEDULE</span>
+          <h3>Class Schedule &amp; Grades</h3>
+          <p>Stay organized with your grades and schedule all in one place.</p>
+          <div class="pc-foot">
+            <span class="mono pc-tech">HTML · CSS · JS</span>
+            <a href="https://classscheduleact4.netlify.app/" target="_blank" class="pc-live">LIVE ↗</a>
+          </div>
+          <div class="drag-handle mono">⠿ DRAG</div>
+        </div>
+
+        <div class="proj-card draggable gsap-card" id="pc3">
+          <div class="pc-header"><span class="pc-num mono">03</span><span class="pc-ico">🚀</span></div>
+          <span class="pc-tag">STUDY</span>
+          <h3>Mini Website</h3>
+          <p>Foundational project exploring web structure and layout with HTML.</p>
+          <div class="pc-foot">
+            <span class="mono pc-tech">HTML · CSS</span>
+            <a href="https://salarfrinz.netlify.app/" target="_blank" class="pc-live">LIVE ↗</a>
+          </div>
+          <div class="drag-handle mono">⠿ DRAG</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact">
+    <div class="section-inner">
+      <div class="sec-head">
+        <span class="sec-num mono">005 /</span>
+        <h2 class="sec-title gsap-title">LET'S <span class="outline">CONNECT</span></h2>
+      </div>
+      <div class="contact-grid">
+        <form class="contact-form gsap-fade" id="contactForm">
+          <div class="field">
+            <label class="mono">NAME //</label>
+            <input type="text" id="cName" placeholder="Your name">
+          </div>
+          <div class="field">
+            <label class="mono">EMAIL //</label>
+            <input type="email" id="cEmail" placeholder="your@email.com">
+          </div>
+          <div class="field">
+            <label class="mono">MESSAGE //</label>
+            <textarea id="cMsg" rows="5" placeholder="What's on your mind?"></textarea>
+          </div>
+          <button type="button" class="btn-primary full" id="submitBtn">SEND MESSAGE ↗</button>
+          <p id="successMsg" class="success-msg mono">✅ SENT! I'll get back to you soon.</p>
+        </form>
+        <div class="contact-info gsap-fade">
+          <div class="info-block"><span class="ib-label mono">// EMAIL</span><a href="mailto:Frinzcyril23@gmail.com" class="ib-val">Frinzcyril23@gmail.com</a></div>
+          <div class="info-block"><span class="ib-label mono">// PHONE</span><span class="ib-val">09924684468</span></div>
+          <div class="info-block"><span class="ib-label mono">// LOCATION</span><span class="ib-val">Cebu City, Philippines</span></div>
+          <div class="info-block"><span class="ib-label mono">// GITHUB</span><a href="https://github.com/frinzzcyril23-cpu" target="_blank" class="ib-val ib-accent">frinzzcyril23-cpu ↗</a></div>
+          <div class="avail-badge"><span class="avail-dot"></span><span class="mono">AVAILABLE FOR OPPORTUNITIES</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-inner">
+      <span class="mono">© 2026 FRINZ CYRIL TAYROS</span>
+      <span class="footer-sep">✦ ✦ ✦</span>
+      <span class="mono">ALL RIGHTS RESERVED</span>
+    </div>
+  </footer>
+
+  <script src="inter.js"></script>
+</body>
+</html>
